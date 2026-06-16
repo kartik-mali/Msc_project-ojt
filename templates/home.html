@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender - Discover Movies</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Movie Recommender</h1>
+        <p style="margin-bottom: 30px; font-size: 1.1rem; color: #8f94a0;">Find your next favorite movie based on advanced recommendation algorithms.</p>
+        
+        <form action="/recommend" method="POST">
+            <input type="text" name="movie" placeholder="Enter a movie title (e.g., Toy Story)..." required>
+            <button type="submit">Recommend</button>
+        </form>
+
+        <div style="background: transparent; margin: 20px 0 0 0; padding: 0;">
+            <a href="/watchlist" class="btn" style="background: transparent; border: 1px solid var(--primary-color); color: var(--primary-color); box-shadow: none;">📂 View Watchlist</a>
+        </div>
+    </div>
+</body>
+</html>

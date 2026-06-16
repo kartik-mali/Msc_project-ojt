@@ -1,0 +1,15 @@
+<h1>Search Results</h1>
+
+{% for m in movies %}
+
+<div>
+    <img src="{{ m.poster }}" width="120">
+    <h3>{{ m.title }}</h3>
+    <p>⭐ {{ m.rating }}</p>
+
+    <a href="/add/{{ m.title }}/{{ m.poster }}/{{ m.rating }}">
+        Add to Watchlist
+    </a>
+</div>
+
+{% endfor %}
